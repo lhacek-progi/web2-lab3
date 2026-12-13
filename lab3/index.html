@@ -1,0 +1,27 @@
+<!doctype html>
+
+<html lang="hr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Breakout - HTML5 Canvas igra</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!--<main>, containa glavni sadzaj stranice, tj. canvas -->
+    <main class="game">
+      <!--canvas na kojem se iscrtava cijela igra, tekst je fallback ako canvas API nije podrzan-->
+      <canvas id="gameCanvas" width="960" height="640">
+        Vaš preglednik ne podržava HTML5 Canvas element.
+      </canvas>
+    </main>
+
+    <footer class="instructions">
+      Kontrole: &larr; / &rarr; (ili A / D) pomicu palicu &middot; SPACE starta
+      igru
+    </footer>
+
+    <!-- defer osigurava da se skripta izvrsi tek nakon sto je DOM ucitan-->
+    <script src="js/game.js" defer></script>
+  </body>
+</html>

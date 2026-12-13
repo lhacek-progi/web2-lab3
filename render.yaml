@@ -1,0 +1,7 @@
+# Render Blueprint - statička web stranica s igrom Breakout (mapa lab3)
+services:
+  - type: web
+    name: web2-breakout
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: ./lab3
